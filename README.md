@@ -111,7 +111,7 @@ Original Xbox games statically recompiled to native PC — *bring your own disc,
 
 ### 💣 Cooking.
 
-*190 repos deep and just getting started — recompilation, agents, engines, inference. If it's hard to run on a modern machine, I'm probably porting it to one.*
+*190 repos deep and just getting started — recompilation, agents, engines, inference.*
 
 **→ [github.com/abilliontokens](https://github.com/abilliontokens)**
 
