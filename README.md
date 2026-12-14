@@ -18,13 +18,13 @@
 
 ---
 
-## 📊 Token burn — live in 3D
+## 📊 Token burn — live
 
 <div align="center">
 
-[![Tokscale Stats](https://tokscale.ai/api/embed/abilliontokens/svg?view=3d)](https://tokscale.ai/u/abilliontokens)
+[![Tokscale Stats](https://tokscale.ai/api/embed/abilliontokens/svg?rank=percent&tokens=compact&cost=compact)](https://tokscale.ai/u/abilliontokens)
 
-**[tokscale.ai/u/abilliontokens](https://tokscale.ai/u/abilliontokens)** — the 3D contribution graph above is live. Every cube is proof of work.
+**[tokscale.ai/u/abilliontokens](https://tokscale.ai/u/abilliontokens)** — live from Tokscale: rank percentile, tokens, and cost.
 
 </div>
 
