@@ -6,7 +6,7 @@
 
 ### Secret weapon.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=900&color=79B8FF&center=true&vCenter=true&width=760&lines=Recompiling+dead+consoles+back+to+life;Building+agents+that+actually+ship;Burning+tokens+in+3D;OSRS+servers%2C+engines+%26+inference+hardware" alt="Recompiling dead consoles back to life — building agents that actually ship — burning tokens in 3D" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=900&color=79B8FF&center=true&vCenter=true&width=760&lines=Recompiling+dead+consoles+back+to+life;Building+agents+that+actually+ship;Burning+tokens+live;OSRS+servers%2C+engines+%26+inference+hardware" alt="Recompiling dead consoles back to life — building agents that actually ship — burning tokens live" />
 
 <br/>
 
